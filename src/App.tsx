@@ -5,6 +5,7 @@ import { SignupPage } from './pages/SignupPage';
 import { DashboardPage } from './pages/DashboardPage';
 import { ContractsPage } from './pages/ContractsPage';
 import { ContractDetailPage } from './pages/ContractDetailPage';
+import { MarketplacePage } from './pages/MarketplacePage';
 
 /** Same routes as CP-mock/src/app/app.routes.ts. */
 export function App() {
@@ -34,6 +35,22 @@ export function App() {
         element={
           <RequireAuth>
             <ContractDetailPage />
+          </RequireAuth>
+        }
+      />
+      <Route
+        path="/marketplace"
+        element={
+          <RequireAuth>
+            <MarketplacePage />
+          </RequireAuth>
+        }
+      />
+      <Route
+        path="/marketplace/:productId"
+        element={
+          <RequireAuth>
+            <MarketplacePage />
           </RequireAuth>
         }
       />

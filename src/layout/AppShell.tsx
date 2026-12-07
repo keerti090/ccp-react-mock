@@ -28,6 +28,7 @@ export const NAV_ITEMS = [
 const NAV_ROUTES: Record<string, string> = {
   Dashboard: '/dashboard',
   Contracts: '/contracts',
+  Marketplace: '/marketplace',
 };
 
 export function AppShell({
